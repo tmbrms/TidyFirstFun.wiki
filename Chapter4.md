@@ -10,8 +10,8 @@ public void doSomething(String first, String Second, String third, String fourth
 }
 ```
 
-私「引数多すぎねぇ？」
-開「あ、でも、○○のときはfirtstとthirdだけいれて後はnullでいいです。××の時はfirstとsecondとforth, △△の時はfirst, second, fifthが入れて後はnullです。5つ全部入れる必要はないからそんなに大変ではないです」
+* 私「引数多すぎねぇ？」
+* 開「あ、でも、○○のときはfirtstとthirdだけいれて後はnullでいいです。××の時はfirstとsecondとforth, △△の時はfirst, second, fifthが入れて後はnullです。5つ全部入れる必要はないからそんなに大変ではないです」
 
 つまり、これは本来3つあるメソッドの、実装を共通にしてしまったということなんですね。すっごくありがちです。ま、コピペで3つ作らなかったのは良かったネ
 
