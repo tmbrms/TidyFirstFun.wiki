@@ -1,1 +1,6 @@
-Welcome to the TidyFirstFun wiki!
+# 「Tidy First?」の感想を書いていくよ！
+
+1日1章、「Tidy First?」を感想を書いていきます。本を読んでる全体なので、「Tidy First?」を持っていない人は買ってね！
+
+[[Chapter1]]
+
