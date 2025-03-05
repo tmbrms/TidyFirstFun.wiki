@@ -22,6 +22,7 @@
 * [[Chapter18]] バッチサイズ
 * [[Chapter19]] リズム
 * [[Chapter20]] 絡まりを解きほぐす
+  * [[Chapter20Supplement]] 補足
 * [[Chapter21]] 先に整頓、あとに整頓、改めて整頓、整頓しない
 * [[Chapter22]] 要素を役立つように関係づける
 * [[Chapter23]] 構造と振る舞い
